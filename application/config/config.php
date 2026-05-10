@@ -23,7 +23,8 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 | a PHP script and you can easily do that on your own.
 |
 */
-$config['base_url'] = 'http://localhost/CI3_landing_page/';
+
+$config['base_url'] = 'http://localhost/landing_page_example';
 
 /*
 |--------------------------------------------------------------------------
